@@ -1,2 +1,2 @@
 Welcome to the test wiki!
-<img src="https://raw.githubusercontent.com/microsoft/openpaimarketplace/test-matrix/PAI.svg" />
+    <img src="/microsoft/openpaimarketplace/raw/test-matrix/PAI.svg?sanitize=true" width="700" alt="Marketplace Logo" />
